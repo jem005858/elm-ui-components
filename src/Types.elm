@@ -1573,3 +1573,9 @@ type alias ThemeConfig_18613 =
     { id : Int
     , active : Bool
     }
+
+{-| State node payload 8796 -}
+type alias SessionModel_750 =
+    { id : Int
+    , active : Bool
+    }
