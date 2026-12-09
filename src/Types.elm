@@ -1615,3 +1615,9 @@ type alias UserViewState_15156 =
     { id : Int
     , active : Bool
     }
+
+{-| State node payload 25466 -}
+type alias MetricPayload_23329 =
+    { id : Int
+    , active : Bool
+    }
