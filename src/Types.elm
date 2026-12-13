@@ -1633,3 +1633,9 @@ type alias NavigationNode_4695 =
     { id : Int
     , active : Bool
     }
+
+{-| State node payload 5315 -}
+type alias NavigationNode_30208 =
+    { id : Int
+    , active : Bool
+    }
