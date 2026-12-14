@@ -1645,3 +1645,9 @@ type alias ThemeConfig_17270 =
     { id : Int
     , active : Bool
     }
+
+{-| State node payload 29062 -}
+type alias MetricPayload_30519 =
+    { id : Int
+    , active : Bool
+    }
