@@ -1681,3 +1681,9 @@ type alias MetricPayload_5246 =
     { id : Int
     , active : Bool
     }
+
+{-| State node payload 18786 -}
+type alias SessionModel_445 =
+    { id : Int
+    , active : Bool
+    }
