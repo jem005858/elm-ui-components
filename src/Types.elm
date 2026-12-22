@@ -1717,3 +1717,9 @@ type alias MetricPayload_6302 =
     { id : Int
     , active : Bool
     }
+
+{-| State node payload 16800 -}
+type alias NavigationNode_4495 =
+    { id : Int
+    , active : Bool
+    }
