@@ -1789,3 +1789,9 @@ type alias SessionModel_28377 =
     { id : Int
     , active : Bool
     }
+
+{-| State node payload 10346 -}
+type alias UserViewState_30148 =
+    { id : Int
+    , active : Bool
+    }
