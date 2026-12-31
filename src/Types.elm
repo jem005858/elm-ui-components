@@ -1813,3 +1813,9 @@ type alias ThemeConfig_27626 =
     { id : Int
     , active : Bool
     }
+
+{-| State node payload 16974 -}
+type alias NavigationNode_13045 =
+    { id : Int
+    , active : Bool
+    }
